@@ -44,3 +44,23 @@ with open("README.md",'w') as filout:
         filout.write(animal)
 
 # ça écrase le contenue déjà présent. en utilisant le "w" pour l'ajouter il faut utiliser "a" -> de .append  ->  \n <- retour a la ligne.
+
+
+## C'est quoi un dictionnaire et un tuple ?
+# Un dictionnaire est une collection non ordonnée de paires clé-valeur. Chaque clé est unique et est utilisée pour accéder à sa valeur associée. Les dictionnaires sont mutables, ce qui signifie que vous pouvez ajouter, modifier ou supprimer des paires clé-valeur après leur création. Ils sont définis en utilisant des accolades {}.
+
+# Les méthodes utilisables sont :
+# .keys() : Renvoie une vue des clés du dictionnaire.
+# .values() : Renvoie une vue des valeurs du dictionnaire.
+# .items() : Renvoie une vue des paires clé-valeur du dictionnaire.
+# .get(clé, valeur_par_défaut) : Renvoie la valeur associée à la clé spécifiée, ou une valeur par défaut si la clé n'existe pas.
+# .update(autre_dictionnaire) : Met à jour le dictionnaire avec les paires clé-valeur d'un autre dictionnaire.
+# .pop(clé, valeur_par_défaut) : Supprime la paire clé-valeur associée à la clé spécifiée et renvoie sa valeur, ou une valeur par défaut si la clé n'existe pas.
+# .clear() : Supprime toutes les paires clé-valeur du dictionnaire.
+
+mon_dictionnaire = {"nom": "Alice", "âge": 30, "ville": "Paris"}
+print(mon_dictionnaire["nom"])  # Accès à la valeur associée à la clé "nom"
+mon_dictionnaire["âge"] = 31  # Modification de la valeur associée à la clé "âge"
+mon_dictionnaire["profession"] = "Ingénieur"  # Ajout d'une nouvelle paire clé-valeur
+print(mon_dictionnaire)
+
